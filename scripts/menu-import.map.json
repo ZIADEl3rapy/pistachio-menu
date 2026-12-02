@@ -1,0 +1,570 @@
+[
+  {
+    "section": "breakfast-sandwiches",
+    "sourceFile": "sources/menu/breakfast-sandwiches/تركي ساندوتش.jpg",
+    "slug": "turkish-sandwich",
+    "nameAr": "تركي ساندوتش",
+    "nameEn": "",
+    "category": "breakfast"
+  },
+  {
+    "section": "breakfast-sandwiches",
+    "sourceFile": "sources/menu/breakfast-sandwiches/رول الفلافل.jpg",
+    "slug": "falafel-roll",
+    "nameAr": "رول الفلافل",
+    "nameEn": "",
+    "category": "breakfast"
+  },
+  {
+    "section": "breakfast-sandwiches",
+    "sourceFile": "sources/menu/breakfast-sandwiches/ساندوتش حلومي.jpg",
+    "slug": "halloumi-sandwich",
+    "nameAr": "ساندوتش حلومي",
+    "nameEn": "",
+    "category": "breakfast"
+  },
+  {
+    "section": "breakfast-sandwiches",
+    "sourceFile": "sources/menu/breakfast-sandwiches/سلايدر تشيكن.jpg",
+    "slug": "chicken-slider",
+    "nameAr": "سلايدر تشيكن",
+    "nameEn": "",
+    "category": "breakfast"
+  },
+  {
+    "section": "breakfast-sandwiches",
+    "sourceFile": "sources/menu/breakfast-sandwiches/سلايدر حلوم.jpg",
+    "slug": "halloumi-slider",
+    "nameAr": "سلايدر حلوم",
+    "nameEn": "",
+    "category": "breakfast"
+  },
+  {
+    "section": "breakfast-sandwiches",
+    "sourceFile": "sources/menu/breakfast-sandwiches/فطور اسطنبولي.jpg",
+    "slug": "istanbul-breakfast",
+    "nameAr": "فطور اسطنبولي",
+    "nameEn": "",
+    "category": "breakfast"
+  },
+  {
+    "section": "breakfast-sandwiches",
+    "sourceFile": "sources/menu/breakfast-sandwiches/كلوب ساندوتش.jpg",
+    "slug": "club-sandwich",
+    "nameAr": "كلوب ساندوتش",
+    "nameEn": "",
+    "category": "breakfast"
+  },
+  {
+    "section": "pasta-salads",
+    "sourceFile": "sources/menu/pasta-salads/باستا بيستو.jpg",
+    "slug": "pesto-pasta",
+    "nameAr": "باستا بيستو",
+    "nameEn": "",
+    "category": "kitchen"
+  },
+  {
+    "section": "pasta-salads",
+    "sourceFile": "sources/menu/pasta-salads/بينك باستا.jpg",
+    "slug": "pink-pasta",
+    "nameAr": "بينك باستا",
+    "nameEn": "",
+    "category": "kitchen"
+  },
+  {
+    "section": "pasta-salads",
+    "sourceFile": "sources/menu/pasta-salads/تشيكن الفريدو.jpg",
+    "slug": "chicken-alfredo",
+    "nameAr": "تشيكن الفريدو",
+    "nameEn": "",
+    "category": "kitchen"
+  },
+  {
+    "section": "pasta-salads",
+    "sourceFile": "sources/menu/pasta-salads/سلطة الفته.jpg",
+    "slug": "fattah-salad",
+    "nameAr": "سلطة الفته",
+    "nameEn": "",
+    "category": "kitchen"
+  },
+  {
+    "section": "pasta-salads",
+    "sourceFile": "sources/menu/pasta-salads/سلطة تمر.jpg",
+    "slug": "date-salad",
+    "nameAr": "سلطة تمر",
+    "nameEn": "",
+    "category": "kitchen"
+  },
+  {
+    "section": "pistachio-signature",
+    "sourceFile": "sources/menu/pistachio-signature/براوني كوكيز.jpg",
+    "slug": "brownie-cookies",
+    "nameAr": "براوني كوكيز",
+    "nameEn": "",
+    "category": "desserts"
+  },
+  {
+    "section": "pistachio-signature",
+    "sourceFile": "sources/menu/pistachio-signature/تشوروس.jpg",
+    "slug": "churros",
+    "nameAr": "تشوروس",
+    "nameEn": "",
+    "category": "desserts"
+  },
+  {
+    "section": "pistachio-signature",
+    "sourceFile": "sources/menu/pistachio-signature/سان سيباستيان تشيز كيك بالشكولاتة.jpg",
+    "slug": "san-sebastian-chocolate-cheesecake",
+    "nameAr": "سان سيباستيان تشيز كيك بالشكولاتة",
+    "nameEn": "",
+    "category": "desserts"
+  },
+  {
+    "section": "pistachio-signature",
+    "sourceFile": "sources/menu/pistachio-signature/سان سيباستيان تشيز كيك مكس بيري.jpg",
+    "slug": "san-sebastian-mixed-berry-cheesecake",
+    "nameAr": "سان سيباستيان تشيز كيك مكس بيري",
+    "nameEn": "",
+    "category": "desserts"
+  },
+  {
+    "section": "pistachio-signature",
+    "sourceFile": "sources/menu/pistachio-signature/فرنش توست.jpg",
+    "slug": "french-toast",
+    "nameAr": "فرنش توست",
+    "nameEn": "",
+    "category": "desserts"
+  },
+  {
+    "section": "pistachio-signature",
+    "sourceFile": "sources/menu/pistachio-signature/كنافة براونيز.jpg",
+    "slug": "kunafa-brownies",
+    "nameAr": "كنافة براونيز",
+    "nameEn": "",
+    "category": "desserts"
+  },
+  {
+    "section": "gathering-sweets",
+    "sourceFile": "sources/menu/gathering-sweets/بوكس الفراوله.jpg",
+    "slug": "strawberry-box",
+    "nameAr": "بوكس الفراوله",
+    "nameEn": "",
+    "category": "desserts"
+  },
+  {
+    "section": "gathering-sweets",
+    "sourceFile": "sources/menu/gathering-sweets/حلو الجمعات.jpg",
+    "slug": "gathering-sweets-platter",
+    "nameAr": "حلو الجمعات",
+    "nameEn": "",
+    "category": "desserts"
+  },
+  {
+    "section": "gathering-sweets",
+    "sourceFile": "sources/menu/gathering-sweets/ميني كريب.jpg",
+    "slug": "mini-crepe",
+    "nameAr": "ميني كريب",
+    "nameEn": "",
+    "category": "desserts"
+  },
+  {
+    "section": "mini-menu",
+    "sourceFile": "sources/menu/mini-menu/بوكس فاوله.jpg",
+    "slug": "fawla-box",
+    "nameAr": "بوكس فاوله",
+    "nameEn": "",
+    "category": "desserts"
+  },
+  {
+    "section": "mini-menu",
+    "sourceFile": "sources/menu/mini-menu/مني كوكيز.jpg",
+    "slug": "mini-cookies",
+    "nameAr": "مني كوكيز",
+    "nameEn": "",
+    "category": "desserts"
+  },
+  {
+    "section": "mini-menu",
+    "sourceFile": "sources/menu/mini-menu/ميني بان كيك.jpg",
+    "slug": "mini-pancakes",
+    "nameAr": "ميني بان كيك",
+    "nameEn": "",
+    "category": "desserts"
+  },
+  {
+    "section": "mini-menu",
+    "sourceFile": "sources/menu/mini-menu/ميني وافل.jpg",
+    "slug": "mini-waffles",
+    "nameAr": "ميني وافل",
+    "nameEn": "",
+    "category": "desserts"
+  },
+  {
+    "section": "crepes-waffles",
+    "sourceFile": "sources/menu/crepes-waffles/براونيز كريب.jpg",
+    "slug": "brownie-crepe",
+    "nameAr": "براونيز كريب",
+    "nameEn": "",
+    "category": "desserts"
+  },
+  {
+    "section": "crepes-waffles",
+    "sourceFile": "sources/menu/crepes-waffles/بيستاشيو كنافه كريب.jpg",
+    "slug": "pistachio-kunafa-crepe",
+    "nameAr": "بيستاشيو كنافه كريب",
+    "nameEn": "",
+    "category": "desserts"
+  },
+  {
+    "section": "crepes-waffles",
+    "sourceFile": "sources/menu/crepes-waffles/تريبل وافل.jpg",
+    "slug": "triple-waffle",
+    "nameAr": "تريبل وافل",
+    "nameEn": "",
+    "category": "desserts"
+  },
+  {
+    "section": "crepes-waffles",
+    "sourceFile": "sources/menu/crepes-waffles/فيتوتشيني كريب.jpg",
+    "slug": "fettuccine-crepe",
+    "nameAr": "فيتوتشيني كريب",
+    "nameEn": "",
+    "category": "desserts"
+  },
+  {
+    "section": "crepes-waffles",
+    "sourceFile": "sources/menu/crepes-waffles/كريب ساده.jpg",
+    "slug": "plain-crepe",
+    "nameAr": "كريب ساده",
+    "nameEn": "",
+    "category": "desserts"
+  },
+  {
+    "section": "crepes-waffles",
+    "sourceFile": "sources/menu/crepes-waffles/كندر كريب.jpg",
+    "slug": "kinder-crepe",
+    "nameAr": "كندر كريب",
+    "nameEn": "",
+    "category": "desserts"
+  },
+  {
+    "section": "crepes-waffles",
+    "sourceFile": "sources/menu/crepes-waffles/نوتيلا كريب.jpg",
+    "slug": "nutella-crepe",
+    "nameAr": "نوتيلا كريب",
+    "nameEn": "",
+    "category": "desserts"
+  },
+  {
+    "section": "crepes-waffles",
+    "sourceFile": "sources/menu/crepes-waffles/وافل بالفواكه.jpg",
+    "slug": "fruit-waffle",
+    "nameAr": "وافل بالفواكه",
+    "nameEn": "",
+    "category": "desserts"
+  },
+  {
+    "section": "crepes-waffles",
+    "sourceFile": "sources/menu/crepes-waffles/وافل ستيك.jpg",
+    "slug": "waffle-stick",
+    "nameAr": "وافل ستيك",
+    "nameEn": "",
+    "category": "desserts"
+  },
+  {
+    "section": "cakes",
+    "sourceFile": "sources/menu/cakes/بيكان تشيز كيك.jpg",
+    "slug": "pecan-cheesecake",
+    "nameAr": "بيكان تشيز كيك",
+    "nameEn": "",
+    "category": "cakes"
+  },
+  {
+    "section": "cakes",
+    "sourceFile": "sources/menu/cakes/تيراميسو.jpg",
+    "slug": "tiramisu",
+    "nameAr": "تيراميسو",
+    "nameEn": "",
+    "category": "cakes"
+  },
+  {
+    "section": "cakes",
+    "sourceFile": "sources/menu/cakes/زعفران ميلك كيك.jpg",
+    "slug": "saffron-milk-cake",
+    "nameAr": "زعفران ميلك كيك",
+    "nameEn": "",
+    "category": "cakes"
+  },
+  {
+    "section": "cakes",
+    "sourceFile": "sources/menu/cakes/كنافه فولكانو.jpg",
+    "slug": "kunafa-volcano",
+    "nameAr": "كنافه فولكانو",
+    "nameEn": "",
+    "category": "cakes"
+  },
+  {
+    "section": "cakes",
+    "sourceFile": "sources/menu/cakes/كيكة التمر.jpg",
+    "slug": "date-cake",
+    "nameAr": "كيكة التمر",
+    "nameEn": "",
+    "category": "cakes"
+  },
+  {
+    "section": "cakes",
+    "sourceFile": "sources/menu/cakes/كيكة العسل.jpg",
+    "slug": "honey-cake",
+    "nameAr": "كيكة العسل",
+    "nameEn": "",
+    "category": "cakes"
+  },
+  {
+    "section": "cakes",
+    "sourceFile": "sources/menu/cakes/كيكة لندن.jpg",
+    "slug": "london-cake",
+    "nameAr": "كيكة لندن",
+    "nameEn": "",
+    "category": "cakes"
+  },
+  {
+    "section": "cakes",
+    "sourceFile": "sources/menu/cakes/ماتيلدا كيك.jpg",
+    "slug": "matilda-cake",
+    "nameAr": "ماتيلدا كيك",
+    "nameEn": "",
+    "category": "cakes"
+  },
+  {
+    "section": "cakes",
+    "sourceFile": "sources/menu/cakes/مالتيزر فولكانو.jpg",
+    "slug": "malteser-volcano",
+    "nameAr": "مالتيزر فولكانو",
+    "nameEn": "",
+    "category": "cakes"
+  },
+  {
+    "section": "cakes",
+    "sourceFile": "sources/menu/cakes/مانجو فولكانو.jpg",
+    "slug": "mango-volcano",
+    "nameAr": "مانجو فولكانو",
+    "nameEn": "",
+    "category": "cakes"
+  },
+  {
+    "section": "cakes",
+    "sourceFile": "sources/menu/cakes/مكس بيري تشيزكيك.jpg",
+    "slug": "mixed-berry-cheesecake",
+    "nameAr": "مكس بيري تشيزكيك",
+    "nameEn": "",
+    "category": "cakes"
+  },
+  {
+    "section": "cakes",
+    "sourceFile": "sources/menu/cakes/مولتن.jpg",
+    "slug": "molten-cake",
+    "nameAr": "مولتن",
+    "nameEn": "",
+    "category": "cakes"
+  },
+  {
+    "section": "cakes",
+    "sourceFile": "sources/menu/cakes/ميني سيغنتشر كيك.jpg",
+    "slug": "mini-signature-cake",
+    "nameAr": "ميني سيغنتشر كيك",
+    "nameEn": "",
+    "category": "cakes"
+  },
+  {
+    "section": "cold-drinks",
+    "sourceFile": "sources/menu/cold-drinks/ايس امريكانو.jpg",
+    "slug": "iced-americano",
+    "nameAr": "ايس امريكانو",
+    "nameEn": "",
+    "category": "cold-drinks"
+  },
+  {
+    "section": "cold-drinks",
+    "sourceFile": "sources/menu/cold-drinks/ايس سبانيش لاتيه.jpg",
+    "slug": "iced-spanish-latte",
+    "nameAr": "ايس سبانيش لاتيه",
+    "nameEn": "",
+    "category": "cold-drinks"
+  },
+  {
+    "section": "cold-drinks",
+    "sourceFile": "sources/menu/cold-drinks/ايس كراميل لاتيه.jpg",
+    "slug": "iced-caramel-latte",
+    "nameAr": "ايس كراميل لاتيه",
+    "nameEn": "",
+    "category": "cold-drinks"
+  },
+  {
+    "section": "cold-drinks",
+    "sourceFile": "sources/menu/cold-drinks/بيبسي.jpg",
+    "slug": "pepsi",
+    "nameAr": "بيبسي",
+    "nameEn": "",
+    "category": "cold-drinks"
+  },
+  {
+    "section": "cold-drinks",
+    "sourceFile": "sources/menu/cold-drinks/دايت بيبسي.jpg",
+    "slug": "diet-pepsi",
+    "nameAr": "دايت بيبسي",
+    "nameEn": "",
+    "category": "cold-drinks"
+  },
+  {
+    "section": "cold-drinks",
+    "sourceFile": "sources/menu/cold-drinks/سفن اب.jpg",
+    "slug": "seven-up",
+    "nameAr": "سفن اب",
+    "nameEn": "",
+    "category": "cold-drinks"
+  },
+  {
+    "section": "cold-drinks",
+    "sourceFile": "sources/menu/cold-drinks/عصير برتقال.jpg",
+    "slug": "orange-juice",
+    "nameAr": "عصير برتقال",
+    "nameEn": "",
+    "category": "cold-drinks"
+  },
+  {
+    "section": "cold-drinks",
+    "sourceFile": "sources/menu/cold-drinks/عصير فراولة.jpg",
+    "slug": "strawberry-juice",
+    "nameAr": "عصير فراولة",
+    "nameEn": "",
+    "category": "cold-drinks"
+  },
+  {
+    "section": "cold-drinks",
+    "sourceFile": "sources/menu/cold-drinks/في 60.jpg",
+    "slug": "v60",
+    "nameAr": "في 60",
+    "nameEn": "",
+    "category": "cold-drinks"
+  },
+  {
+    "section": "cold-drinks",
+    "sourceFile": "sources/menu/cold-drinks/ليمون نعناع.jpg",
+    "slug": "lemon-mint",
+    "nameAr": "ليمون نعناع",
+    "nameEn": "",
+    "category": "cold-drinks"
+  },
+  {
+    "section": "cold-drinks",
+    "sourceFile": "sources/menu/cold-drinks/ليمونادا.jpg",
+    "slug": "lemonade",
+    "nameAr": "ليمونادا",
+    "nameEn": "",
+    "category": "cold-drinks"
+  },
+  {
+    "section": "cold-drinks",
+    "sourceFile": "sources/menu/cold-drinks/ماتشا باردة.jpg",
+    "slug": "iced-matcha",
+    "nameAr": "ماتشا باردة",
+    "nameEn": "",
+    "category": "cold-drinks"
+  },
+  {
+    "section": "cold-drinks",
+    "sourceFile": "sources/menu/cold-drinks/موهيتو الفراولة.jpg",
+    "slug": "strawberry-mojito",
+    "nameAr": "موهيتو الفراولة",
+    "nameEn": "",
+    "category": "cold-drinks"
+  },
+  {
+    "section": "cold-drinks",
+    "sourceFile": "sources/menu/cold-drinks/موهيتو بلو لاجون.jpg",
+    "slug": "blue-lagoon-mojito",
+    "nameAr": "موهيتو بلو لاجون",
+    "nameEn": "",
+    "category": "cold-drinks"
+  },
+  {
+    "section": "cold-drinks",
+    "sourceFile": "sources/menu/cold-drinks/مياه معدنية.jpg",
+    "slug": "mineral-water",
+    "nameAr": "مياه معدنية",
+    "nameEn": "",
+    "category": "cold-drinks"
+  },
+  {
+    "section": "hot-drinks",
+    "sourceFile": "sources/menu/hot-drinks/اسبانيش لاتيه ساخنة.jpg",
+    "slug": "hot-spanish-latte",
+    "nameAr": "اسبانيش لاتيه ساخنة",
+    "nameEn": "",
+    "category": "hot-drinks"
+  },
+  {
+    "section": "hot-drinks",
+    "sourceFile": "sources/menu/hot-drinks/الشوكولاته الساخنة.jpg",
+    "slug": "hot-chocolate",
+    "nameAr": "الشوكولاته الساخنة",
+    "nameEn": "",
+    "category": "hot-drinks"
+  },
+  {
+    "section": "hot-drinks",
+    "sourceFile": "sources/menu/hot-drinks/أمريكانو.jpg",
+    "slug": "americano",
+    "nameAr": "أمريكانو",
+    "nameEn": "",
+    "category": "hot-drinks"
+  },
+  {
+    "section": "hot-drinks",
+    "sourceFile": "sources/menu/hot-drinks/دلة القهوة العربية.jpg",
+    "slug": "arabic-coffee-dallah",
+    "nameAr": "دلة القهوة العربية",
+    "nameEn": "",
+    "category": "hot-drinks"
+  },
+  {
+    "section": "hot-drinks",
+    "sourceFile": "sources/menu/hot-drinks/شوكولاتة موكا.jpg",
+    "slug": "mocha",
+    "nameAr": "شوكولاتة موكا",
+    "nameEn": "",
+    "category": "hot-drinks"
+  },
+  {
+    "section": "hot-drinks",
+    "sourceFile": "sources/menu/hot-drinks/قهوة تركية.jpg",
+    "slug": "turkish-coffee",
+    "nameAr": "قهوة تركية",
+    "nameEn": "",
+    "category": "hot-drinks"
+  },
+  {
+    "section": "hot-drinks",
+    "sourceFile": "sources/menu/hot-drinks/قهوة فرنسيه.jpg",
+    "slug": "french-coffee",
+    "nameAr": "قهوة فرنسيه",
+    "nameEn": "",
+    "category": "hot-drinks"
+  },
+  {
+    "section": "hot-drinks",
+    "sourceFile": "sources/menu/hot-drinks/كابتشينو.jpg",
+    "slug": "cappuccino",
+    "nameAr": "كابتشينو",
+    "nameEn": "",
+    "category": "hot-drinks"
+  },
+  {
+    "section": "hot-drinks",
+    "sourceFile": "sources/menu/hot-drinks/لاتيه.jpg",
+    "slug": "latte",
+    "nameAr": "لاتيه",
+    "nameEn": "",
+    "category": "hot-drinks"
+  }
+]

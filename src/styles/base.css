@@ -1,0 +1,717 @@
+/* --------------------------------------------------------------------------
+   Fonts (self-hosted; no external font or asset CDN is used)
+   -------------------------------------------------------------------------- */
+
+@font-face {
+  font-family: 'Manrope';
+  src: url('/fonts/manrope-latin.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Fraunces';
+  src: url('/fonts/fraunces-latin.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Fraunces';
+  src: url('/fonts/fraunces-latin-italic.woff2') format('woff2');
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+/* --------------------------------------------------------------------------
+   Reset + accessible defaults
+   -------------------------------------------------------------------------- */
+
+@layer base {
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header-height) + 28px);
+  background-color: var(--bg-primary);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow-x: clip;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  /* Required theme transition: colour only, never geometry. */
+  transition:
+    background-color var(--ease-theme),
+    color var(--ease-theme);
+}
+
+/* Arabic typography: the bundled display faces only cover Latin, so switch
+   to a system Arabic stack and relax the Latin-only letter-spacing rules. */
+html[lang='ar'] body,
+html[lang='ar'] button,
+html[lang='ar'] input,
+html[lang='ar'] select,
+html[lang='ar'] textarea,
+html[lang='ar'] :where(h1, h2, h3, h4, h5, h6) {
+  font-family: var(--font-arabic);
+}
+
+html[lang='ar'] :where(h1, h2, h3, h4, h5, h6, p, span, a, button, label, small, strong, em, li, legend, option) {
+  letter-spacing: 0;
+}
+
+html[lang='ar'] .eyebrow {
+  letter-spacing: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-weight: 500;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+img,
+svg,
+picture {
+  display: block;
+}
+
+img {
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+legend {
+  padding: 0;
+}
+
+button {
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+input,
+select,
+textarea {
+  border-radius: 0;
+}
+
+textarea {
+  resize: vertical;
+}
+
+::selection {
+  background: var(--accent-soft-strong);
+  color: var(--text-primary);
+}
+
+:where(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+
+}
+
+input[type='search']::-webkit-search-cancel-button,
+input[type='search']::-webkit-search-decoration {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+::placeholder {
+  color: var(--text-tertiary);
+  opacity: 1;
+}
+
+/* Cross-fades every colour in the interface during a theme switch. Using a
+   short-lived class means regular hover states keep their own, faster timing. */
+html.theme-transitioning body,
+html.theme-transitioning body *,
+html.theme-transitioning body *::before,
+html.theme-transitioning body *::after {
+  transition-property: background-color, color, border-color, fill, stroke, box-shadow !important;
+  transition-duration: 0.4s !important;
+  transition-timing-function: ease-in-out !important;
+}
+
+/* The header owns one 300ms colour timing. The bar and curve fill are listed
+   explicitly so both surfaces interpolate on the same clock; the broader
+   property list keeps borders, the Moon/Sun swap and the shadow in step. */
+html.theme-transitioning .site-header,
+html.theme-transitioning .site-header *,
+html.theme-transitioning .site-header *::before,
+html.theme-transitioning .site-header *::after {
+  transition-property: background-color, color, border-color, fill, stroke, box-shadow, opacity, transform !important;
+  transition-duration: var(--header-transition-duration) !important;
+  transition-timing-function: var(--header-transition-ease) !important;
+}
+
+/* Both header surfaces read the same solid token, so there is no gradient
+   stop to lag behind the bar during a theme switch. The path overlaps the bar
+   by 1px to hide the antialiasing seam where the two layers meet. */
+.site-header__bar,
+.site-header__curve-fill {
+  transition-property: background-color, fill, color;
+  transition-duration: var(--header-transition-duration);
+  transition-timing-function: var(--header-transition-ease);
+}
+
+.site-header__bar {
+  background-color: var(--header-bg);
+}
+
+.site-header__curve-fill {
+  fill: var(--header-bg);
+}
+
+/* Promote only the surfaces that actually repaint, and only for the duration
+   of the theme class, so the sticky header keeps its normal compositing. */
+html.theme-transitioning .site-header,
+html.theme-transitioning .site-header__bar,
+html.theme-transitioning .site-header__curve,
+html.theme-transitioning .site-header__curve-fill {
+  will-change: background-color, fill;
+}
+
+/* The global placeholder token is tuned for the cream page canvas; these two
+   rules keep the header capsule readable against both its surfaces. */
+.header-search__input::placeholder {
+  color: rgba(45, 55, 72, 0.42);
+  transition: color 200ms ease-in-out;
+}
+
+[data-theme='dark'] .header-search__input::placeholder {
+  color: rgba(234, 231, 225, 0.4);
+}
+
+/* Below `lg` the pill collapses to an icon. This panel reuses the same query
+   state rather than introducing a second search field. */
+.header-mobile-search {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  left: 0;
+  z-index: 20;
+  padding: 12px var(--gutter) 16px;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.42);
+  background: var(--header-curve-end);
+  box-shadow: 0 22px 34px rgba(16, 20, 14, 0.22);
+  animation: header-search-drop 0.2s ease-out both;
+}
+
+.header-mobile-search__form {
+  display: flex;
+  width: 100%;
+  max-width: 640px;
+  height: 46px;
+  align-items: center;
+  gap: 8px;
+  margin-inline: auto;
+  padding: 0 6px 0 14px;
+  border: 1px solid rgba(212, 175, 55, 0.48);
+  border-radius: 999px;
+  background: #fafafa;
+  color: #2d3748;
+  box-shadow: inset 0 0 0 1px rgba(212, 175, 55, 0.12);
+  transition:
+    background-color 200ms ease,
+    border-color 200ms ease,
+    color 200ms ease;
+}
+
+[data-theme='dark'] .header-mobile-search__form {
+  background: rgba(255, 255, 255, 0.06);
+  color: #eae7e1;
+}
+
+.header-mobile-search__icon {
+  flex: 0 0 auto;
+  opacity: 0.5;
+}
+
+.header-mobile-search__input {
+  font-size: 16px;
+}
+
+.header-mobile-search__clear {
+  display: grid;
+  width: 28px;
+  height: 28px;
+  flex: 0 0 28px;
+  place-items: center;
+  border-radius: 50%;
+  color: currentColor;
+  opacity: 0.6;
+  transition:
+    background-color 200ms ease,
+    opacity 200ms ease;
+}
+
+.header-mobile-search__clear:hover {
+  background: rgba(45, 55, 72, 0.08);
+  opacity: 1;
+}
+
+[data-theme='dark'] .header-mobile-search__clear:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.header-mobile-search__submit {
+  height: 34px;
+  flex: 0 0 auto;
+  padding: 0 15px;
+  border-radius: 999px;
+  background: #d4af37;
+  color: #1a1d1a;
+  font-size: 0.66rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  transition:
+    background-color 200ms ease,
+    transform 200ms ease;
+}
+
+.header-mobile-search__submit:hover {
+  background: #e3c25a;
+}
+
+.header-mobile-search__submit:active {
+  transform: scale(0.97);
+}
+
+/* The header brand logo replaces the inline pistachio mark. Its intrinsic
+   width/height attributes reserve the box before the bitmap arrives. The hover
+   rotation stays scoped to the logo itself. */
+.brand-logo {
+  width: auto;
+  height: 48px;
+  border-radius: 9999px;
+  object-fit: cover;
+  transition: transform 300ms ease-out;
+}
+
+/* Shared loading skeleton for the header logo and the menu card imagery. The
+   decoded bitmap paints over the background, so no load-state JavaScript is
+   needed and the reserved aspect ratio prevents layout shift. */
+.brand-logo,
+.product-card__picture {
+  background-color: var(--bg-media);
+  background-image: linear-gradient(
+    100deg,
+    transparent 20%,
+    var(--skeleton-shine) 50%,
+    transparent 80%
+  );
+  background-position: 50% 0;
+  background-repeat: no-repeat;
+  background-size: 200% 100%;
+  animation: skeleton-shimmer 1.4s ease-in-out 2;
+}
+
+@keyframes skeleton-shimmer {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .brand-logo,
+  .product-card__picture {
+    animation: none;
+  }
+}
+
+@keyframes header-search-drop {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Shared primitives
+   -------------------------------------------------------------------------- */
+
+.app {
+  position: relative;
+  overflow: clip;
+}
+
+.shell {
+  width: min(calc(100% - (var(--gutter) * 2)), var(--shell-max));
+  margin-inline: auto;
+}
+
+.sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 16px;
+  z-index: 1000;
+  padding: 12px 18px;
+  border-radius: var(--radius-xs);
+  background: var(--accent-color);
+  color: var(--on-accent);
+  font-size: 0.8rem;
+  font-weight: 700;
+  transition: top 0.2s ease;
+}
+
+html[dir='rtl'] .skip-link {
+  left: auto;
+  right: 16px;
+}
+
+.skip-link__ar {
+  display: none;
+}
+
+html[lang='ar'] .skip-link__en {
+  display: none;
+}
+
+html[lang='ar'] .skip-link__ar {
+  display: inline;
+}
+
+.skip-link:focus {
+  top: 14px;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--accent-ink);
+  font-size: 0.625rem;
+  font-weight: 750;
+  letter-spacing: 0.18em;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+
+.eyebrow--light {
+  color: var(--feature-soft);
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.7rem, 5vw, 4.9rem);
+  font-weight: 460;
+  letter-spacing: -0.045em;
+  line-height: 0.94;
+}
+
+.section-title em {
+  display: block;
+  color: var(--accent-ink);
+  font-style: italic;
+  font-weight: 350;
+}
+
+.section-title--light {
+  color: var(--feature-text);
+}
+
+.section-title--light em {
+  color: var(--feature-soft);
+}
+
+.button {
+  display: inline-flex;
+  min-height: 47px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 0 20px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 720;
+  letter-spacing: 0.015em;
+  line-height: 1;
+  white-space: nowrap;
+  transition:
+    background-color var(--ease-theme),
+    border-color var(--ease-theme),
+    color var(--ease-theme),
+    opacity 0.2s ease;
+}
+
+.button:hover {
+  transform: none;
+}
+
+.button:active {
+  opacity: 0.82;
+}
+
+.button--primary {
+  background: var(--accent-color);
+  color: var(--on-accent);
+}
+
+.button--primary:hover {
+  background: var(--accent-hover);
+}
+
+.button--secondary {
+  border-color: var(--border-strong);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+}
+
+.button--secondary:hover {
+  background: var(--bg-muted);
+}
+
+.button--light {
+  background: var(--feature-text);
+  color: var(--feature-bg);
+}
+
+.button--light:hover {
+  background: #fffdf4;
+}
+
+.button--full {
+  width: 100%;
+}
+
+.button__price {
+  margin-left: auto;
+  font-variant-numeric: tabular-nums;
+  font-weight: 620;
+  opacity: 0.8;
+}
+
+.button svg {
+  flex: 0 0 auto;
+}
+
+.icon-button {
+  display: inline-flex;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  border-radius: 50%;
+  color: var(--text-primary);
+  transition:
+    background-color var(--ease-theme),
+    border-color var(--ease-theme),
+    color var(--ease-theme),
+    opacity 0.2s ease;
+}
+
+.icon-button:hover {
+  background: var(--bg-muted);
+}
+
+.icon-button:disabled {
+  opacity: 0.42;
+}
+
+.text-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  width: fit-content;
+  color: var(--text-primary);
+  font-size: 0.76rem;
+  font-weight: 720;
+  letter-spacing: 0.01em;
+  transition: color var(--ease-theme);
+}
+
+.text-link::after {
+  position: absolute;
+  right: 0;
+  bottom: -3px;
+  left: 0;
+  height: 1px;
+  background: currentColor;
+  content: '';
+  opacity: 0.45;
+  transform: scaleX(1);
+  transform-origin: left;
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.text-link:hover {
+  color: var(--accent-ink);
+}
+
+.text-link:hover::after {
+  opacity: 1;
+  transform: scaleX(0.42);
+}
+
+.media-picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.media-picture img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  min-height: 25px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  font-size: 0.55rem;
+  font-weight: 800;
+  letter-spacing: 0.11em;
+  line-height: 1;
+  text-transform: uppercase;
+  backdrop-filter: blur(8px);
+}
+
+.badge--bestseller {
+  background: var(--bestseller-bg);
+  color: var(--bestseller-text);
+}
+
+.badge--new {
+  background: var(--new-bg);
+  color: var(--new-text);
+}
+
+.spinner {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 auto;
+  border: 2px solid currentColor;
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  /* The header's theme rule is more specific than the universal reset above,
+     so it needs an explicit reduced-motion opt-out as well. */
+  html.theme-transitioning .site-header,
+  html.theme-transitioning .site-header *,
+  html.theme-transitioning .site-header *::before,
+  html.theme-transitioning .site-header *::after {
+    transition-duration: 0.01ms !important;
+  }
+
+  html.theme-transitioning .site-header,
+  html.theme-transitioning .site-header__bar,
+  html.theme-transitioning .site-header__curve,
+  html.theme-transitioning .site-header__curve-fill {
+    will-change: auto;
+  }
+}

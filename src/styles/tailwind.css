@@ -1,0 +1,26 @@
+/*
+ * Tailwind is scoped to utility output only. Preflight is intentionally
+ * omitted so the existing design system keeps its own reset and typography.
+ */
+@layer theme, base, components, utilities;
+
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+@source "../**/*.{ts,tsx}";
+
+/* The app toggles `data-theme` on <html>; map Tailwind's dark variant to it. */
+@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
+
+@theme {
+  --color-pistachio: #a2b997;
+  --color-pistachio-deep: #92a888;
+  --color-charcoal: #2d3748;
+  --color-cream: #f8f4e8;
+  --color-gold: #d4af37;
+  --color-paper: #fafafa;
+  --color-night: #1a1d1a;
+  --color-ivory: #eae7e1;
+
+  --font-brand: "Fraunces", "Iowan Old Style", "Palatino Linotype", serif;
+}

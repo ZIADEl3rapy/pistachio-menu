@@ -1,0 +1,357 @@
+[
+  {
+    "path": "sources/menu/breakfast-sandwiches/تركي ساندوتش.jpg",
+    "bytes": 132085,
+    "sha256": "3f5aa5c2a862d78e85d6627f19364dd14923b7ac640085205cee18c932007b4a"
+  },
+  {
+    "path": "sources/menu/breakfast-sandwiches/رول الفلافل.jpg",
+    "bytes": 119962,
+    "sha256": "990fe99011d50b4eb574da15e6342d10a716333b86a66d9611b68c2a2069a772"
+  },
+  {
+    "path": "sources/menu/breakfast-sandwiches/ساندوتش حلومي.jpg",
+    "bytes": 117109,
+    "sha256": "0c3abdc3294ad4862afd7188da5e27014317759ad2e0a4af4994481ae21f94bb"
+  },
+  {
+    "path": "sources/menu/breakfast-sandwiches/سلايدر تشيكن.jpg",
+    "bytes": 123736,
+    "sha256": "f948d6bfcddb3dffefd3e7e3d1299cee3f6893ec9b68856a630333d844795adb"
+  },
+  {
+    "path": "sources/menu/breakfast-sandwiches/سلايدر حلوم.jpg",
+    "bytes": 118181,
+    "sha256": "6eb634b8860a12d2f81501fbad07bbb9d38a6bc19b299406e55eb61ac7db6b67"
+  },
+  {
+    "path": "sources/menu/breakfast-sandwiches/فطور اسطنبولي.jpg",
+    "bytes": 156389,
+    "sha256": "ff8b017ae6c5d4a31bba15b2a0a006ce3056f7b43a0a7201a3a27a1847eb161b"
+  },
+  {
+    "path": "sources/menu/breakfast-sandwiches/كلوب ساندوتش.jpg",
+    "bytes": 125966,
+    "sha256": "f9b5878641a810de29b6b3a4bdc18d80e7645499f898c648f0632f88500dcfcc"
+  },
+  {
+    "path": "sources/menu/pasta-salads/باستا بيستو.jpg",
+    "bytes": 116537,
+    "sha256": "72cd294ff17db3fe33208f34140ac9c7fc8acb52e9eacf9b922ad5909849d867"
+  },
+  {
+    "path": "sources/menu/pasta-salads/بينك باستا.jpg",
+    "bytes": 121611,
+    "sha256": "87ed6aa15faa3153d704f9e052ffa1637d9d44acfe3b7e59d8744f3e8007dc97"
+  },
+  {
+    "path": "sources/menu/pasta-salads/تشيكن الفريدو.jpg",
+    "bytes": 109657,
+    "sha256": "e17420b40b9fcdeb69ac26de187d1de5099399090f77629a6b08d8816c13fd1f"
+  },
+  {
+    "path": "sources/menu/pasta-salads/سلطة الفته.jpg",
+    "bytes": 113793,
+    "sha256": "3162eb7df6679a45a42006bc67745faed0ab0de4bdac4e46a86aed8f1771ad5a"
+  },
+  {
+    "path": "sources/menu/pasta-salads/سلطة تمر.jpg",
+    "bytes": 134933,
+    "sha256": "37351e30d2406bddfb05fc9fdadef4069df55c0eaa3bed27e0939e68bdb7fc8e"
+  },
+  {
+    "path": "sources/menu/pistachio-signature/براوني كوكيز.jpg",
+    "bytes": 121526,
+    "sha256": "6ac4781fe1aa613ed967878429435830426cdf60667c9b84c826a36cc3dffaf5"
+  },
+  {
+    "path": "sources/menu/pistachio-signature/تشوروس.jpg",
+    "bytes": 119809,
+    "sha256": "9add132d144b723f9fabb06239644ff4da9d3cf84528c7ce7b138943465dbe29"
+  },
+  {
+    "path": "sources/menu/pistachio-signature/سان سيباستيان تشيز كيك بالشكولاتة.jpg",
+    "bytes": 95825,
+    "sha256": "6d1e5ec387762702a5aa7cdd8c3b9165d6b1887ef532fd1d883ee48185ffe826"
+  },
+  {
+    "path": "sources/menu/pistachio-signature/سان سيباستيان تشيز كيك مكس بيري.jpg",
+    "bytes": 101078,
+    "sha256": "9333e89b379b472b370270029fe316c0d421916481f4b3782bc501fc0b074a5f"
+  },
+  {
+    "path": "sources/menu/pistachio-signature/فرنش توست.jpg",
+    "bytes": 121991,
+    "sha256": "6bb40d21812f4378c040a72cf8285fd65515fdfe42564c70dbc113e482d22b3b"
+  },
+  {
+    "path": "sources/menu/pistachio-signature/كنافة براونيز.jpg",
+    "bytes": 121437,
+    "sha256": "54e481a618db501939461fef4df1512db93331baf19794fedb269e789bcdc540"
+  },
+  {
+    "path": "sources/menu/gathering-sweets/بوكس الفراوله.jpg",
+    "bytes": 118428,
+    "sha256": "4566ac8ae3649653b9f7e284780dabc9fedbe4304ff7b475ecbc862228242d56"
+  },
+  {
+    "path": "sources/menu/gathering-sweets/حلو الجمعات.jpg",
+    "bytes": 131573,
+    "sha256": "2c1b25b30eb291120178b1ae3910cde73aa40d7b30cfca720481b630b46b8646"
+  },
+  {
+    "path": "sources/menu/gathering-sweets/ميني كريب.jpg",
+    "bytes": 133744,
+    "sha256": "93076fe6d7e54b93619e9a4767773e0ea50b87bf14f9c7f1407ff8a260467cbc"
+  },
+  {
+    "path": "sources/menu/mini-menu/بوكس فاوله.jpg",
+    "bytes": 108214,
+    "sha256": "b863eb24c4a9b013ad4bac15d5848d59ea24c0530a309d020a089c5c9d5ec9ee"
+  },
+  {
+    "path": "sources/menu/mini-menu/مني كوكيز.jpg",
+    "bytes": 71214,
+    "sha256": "e03ae27b1fd7d86d30c7fed85433530aa96de3ceaa256703dbfff6a91b105107"
+  },
+  {
+    "path": "sources/menu/mini-menu/ميني بان كيك.jpg",
+    "bytes": 95777,
+    "sha256": "01e3b960bae64b988148450968cc256a5ccb3bbc891d9630eb3386cb7399bff5"
+  },
+  {
+    "path": "sources/menu/mini-menu/ميني وافل.jpg",
+    "bytes": 77954,
+    "sha256": "b69869baa7143fec55b047a484d589a29f8db11366f64948130a2253ab0cd4ce"
+  },
+  {
+    "path": "sources/menu/crepes-waffles/براونيز كريب.jpg",
+    "bytes": 132352,
+    "sha256": "dae606692767ae1ec7a7e0a3afaf22044a4383b0734a54ef334cd0dd3495b734"
+  },
+  {
+    "path": "sources/menu/crepes-waffles/بيستاشيو كنافه كريب.jpg",
+    "bytes": 123889,
+    "sha256": "d04114c57d3e666053fa532d0e1fe35a4b5210b80f0ef2da0031e98d48989c32"
+  },
+  {
+    "path": "sources/menu/crepes-waffles/تريبل وافل.jpg",
+    "bytes": 126956,
+    "sha256": "5d1e17dad93581f252b8be0bc7e578b7352593cfc3b06b4e33227d0eb909f579"
+  },
+  {
+    "path": "sources/menu/crepes-waffles/فيتوتشيني كريب.jpg",
+    "bytes": 120999,
+    "sha256": "247f2b33b3755adf21f8251b8be118bfda15df613d3be7f03e7d190ebf2a7805"
+  },
+  {
+    "path": "sources/menu/crepes-waffles/كريب ساده.jpg",
+    "bytes": 126616,
+    "sha256": "811fa16bf4428e6aa6fd1eb21968b879786043c997dd3411f0e65c60e9dadf98"
+  },
+  {
+    "path": "sources/menu/crepes-waffles/كندر كريب.jpg",
+    "bytes": 122644,
+    "sha256": "b62108303f52c78eacff2b89f13bde089d6f7fac2d93169c849f9fb8b4604731"
+  },
+  {
+    "path": "sources/menu/crepes-waffles/نوتيلا كريب.jpg",
+    "bytes": 145709,
+    "sha256": "f5e8061494f8f2b13f0efbfcb29d1c7297ef7242f4d53c61b0d90d5f2b8fb153"
+  },
+  {
+    "path": "sources/menu/crepes-waffles/وافل بالفواكه.jpg",
+    "bytes": 117301,
+    "sha256": "f01c1701de0843abfc973f0052505ee3d52ff3dcef51bd92c403ff751e57141e"
+  },
+  {
+    "path": "sources/menu/crepes-waffles/وافل ستيك.jpg",
+    "bytes": 110517,
+    "sha256": "9918c6365b076a9e4dd87c1af88781a69b96eb4af96b9872aaa790da5bdb0d7d"
+  },
+  {
+    "path": "sources/menu/cakes/بيكان تشيز كيك.jpg",
+    "bytes": 111221,
+    "sha256": "0f5702e438f339bc9ede88832dbf13b96ca0a9a9d0b09db36e28edb4294d8801"
+  },
+  {
+    "path": "sources/menu/cakes/تيراميسو.jpg",
+    "bytes": 118935,
+    "sha256": "9f74b282339521b45191f36a0bf8f90d25d1b7a24b3f6dd3879317591eda3c92"
+  },
+  {
+    "path": "sources/menu/cakes/زعفران ميلك كيك.jpg",
+    "bytes": 105595,
+    "sha256": "4637123d0d44c0d6e79519a903bdee9e56dfd3a367bbcfd4ee412955c92dc71b"
+  },
+  {
+    "path": "sources/menu/cakes/كنافه فولكانو.jpg",
+    "bytes": 99544,
+    "sha256": "00b485658d09e3a6e640d26d99012bc5638d809387c1148e6bd18d903fcef174"
+  },
+  {
+    "path": "sources/menu/cakes/كيكة التمر.jpg",
+    "bytes": 102496,
+    "sha256": "60e321beda99f35d8560c857fcffbdaf3e45ba3944436611b5176b07c4db42e7"
+  },
+  {
+    "path": "sources/menu/cakes/كيكة العسل.jpg",
+    "bytes": 116791,
+    "sha256": "26a434da167704d54f039f38c504b42ce916056e75fe05ea6098aeb69e687607"
+  },
+  {
+    "path": "sources/menu/cakes/كيكة لندن.jpg",
+    "bytes": 105453,
+    "sha256": "9c4f92053ffcd17f6cf6416e2f8fc3bda2b6d41070d7d48affc6bc3873df425b"
+  },
+  {
+    "path": "sources/menu/cakes/ماتيلدا كيك.jpg",
+    "bytes": 113272,
+    "sha256": "56c8e159b1a73a2329be290af6956c1aae15d7b66ed0f38e031ffce4b23ee138"
+  },
+  {
+    "path": "sources/menu/cakes/مالتيزر فولكانو.jpg",
+    "bytes": 90736,
+    "sha256": "031bac7eed43240635b4c2e047f7be8d0a5337d723c0e78a732a4aa9baadacd7"
+  },
+  {
+    "path": "sources/menu/cakes/مانجو فولكانو.jpg",
+    "bytes": 89153,
+    "sha256": "fa53a76ee595cb0624dea5e5703d2d0e4c8b661f8542a59806ab66e23683fab8"
+  },
+  {
+    "path": "sources/menu/cakes/مكس بيري تشيزكيك.jpg",
+    "bytes": 111152,
+    "sha256": "393b2d939b0e1a52931fd52d2e1b524df46e7bbc7f5e55f40a354024c7a435f5"
+  },
+  {
+    "path": "sources/menu/cakes/مولتن.jpg",
+    "bytes": 124649,
+    "sha256": "707746cb781400b6ede42ff597f28f45dea4788a96960814e06025200b3af978"
+  },
+  {
+    "path": "sources/menu/cakes/ميني سيغنتشر كيك.jpg",
+    "bytes": 104418,
+    "sha256": "810539c93b1c34f5fd2743456f86025448f7310c13886c95c94a54ade4b86ce2"
+  },
+  {
+    "path": "sources/menu/cold-drinks/ايس امريكانو.jpg",
+    "bytes": 82031,
+    "sha256": "86f33ab0223057abbbe8783444505e907cb164a50e714df6058d16b5615b580b"
+  },
+  {
+    "path": "sources/menu/cold-drinks/ايس سبانيش لاتيه.jpg",
+    "bytes": 73372,
+    "sha256": "040b328bb28e1774b66693f6789b1c9e5be43a5d5a460dcef37cb1ca8aad0d48"
+  },
+  {
+    "path": "sources/menu/cold-drinks/ايس كراميل لاتيه.jpg",
+    "bytes": 77378,
+    "sha256": "ec2fd42b95bbfcb3592e4cdd6e23ca488e27e9cbc5c623e380afc9ba6e562aa4"
+  },
+  {
+    "path": "sources/menu/cold-drinks/بيبسي.jpg",
+    "bytes": 83186,
+    "sha256": "84464ed676f48fe07fdd3c77e024523ddfbdc55722143f4b2bdcc77ae4dfcae1"
+  },
+  {
+    "path": "sources/menu/cold-drinks/دايت بيبسي.jpg",
+    "bytes": 83330,
+    "sha256": "b75173250af56054d2445e85a2f9274e5d31491399864f11c36ee49ba49f2682"
+  },
+  {
+    "path": "sources/menu/cold-drinks/سفن اب.jpg",
+    "bytes": 78993,
+    "sha256": "40e53612a183ad69e715ceeca6a5360252dcc2241bfe9fd63ef9561aa18551c8"
+  },
+  {
+    "path": "sources/menu/cold-drinks/عصير برتقال.jpg",
+    "bytes": 76616,
+    "sha256": "a47e2aa5688b374a0dec0271f576c1bf66445197cedb663562658fcc5fb6f521"
+  },
+  {
+    "path": "sources/menu/cold-drinks/عصير فراولة.jpg",
+    "bytes": 76942,
+    "sha256": "f7dc6ca130e5071c78e39ccbc5c82947084387af4557e3e776832ce660c87b99"
+  },
+  {
+    "path": "sources/menu/cold-drinks/في 60.jpg",
+    "bytes": 87308,
+    "sha256": "eca3b509caf2e1f523ee805be3fd2f47cf65712c3c07c5696719140f8687ddc2"
+  },
+  {
+    "path": "sources/menu/cold-drinks/ليمون نعناع.jpg",
+    "bytes": 71061,
+    "sha256": "ff3d4bdfcd1610cf7ca2414957a25b2ba4b1b8967ee9a3b071b17727e45a1f5c"
+  },
+  {
+    "path": "sources/menu/cold-drinks/ليمونادا.jpg",
+    "bytes": 72614,
+    "sha256": "5d5908b72762c34bf2d9324581359166062f4c09407da270646ec2d491259db9"
+  },
+  {
+    "path": "sources/menu/cold-drinks/ماتشا باردة.jpg",
+    "bytes": 70818,
+    "sha256": "4cb70caeacc563a5efbfaf06acfa7697304e9835804d6bbb4adadfb7b48a3457"
+  },
+  {
+    "path": "sources/menu/cold-drinks/موهيتو الفراولة.jpg",
+    "bytes": 82536,
+    "sha256": "5792e3a099fe2388bd60539b2cbbb5ca6f86ce3372f99071b48983ccde9e4429"
+  },
+  {
+    "path": "sources/menu/cold-drinks/موهيتو بلو لاجون.jpg",
+    "bytes": 71432,
+    "sha256": "19f1f772676580d8d10df05f0d1978f3f84a69254f85c5ed864f63a8e4b4977a"
+  },
+  {
+    "path": "sources/menu/cold-drinks/مياه معدنية.jpg",
+    "bytes": 68138,
+    "sha256": "566f75264fa985579ba35fda4335cd69ceb6c3fa89bf664304404ab8bcdca174"
+  },
+  {
+    "path": "sources/menu/hot-drinks/اسبانيش لاتيه ساخنة.jpg",
+    "bytes": 83810,
+    "sha256": "c18a682fe9c56448e2b0fed4d7ac3a8bdb59dd8dd95349ce1f050ca7653f9164"
+  },
+  {
+    "path": "sources/menu/hot-drinks/الشوكولاته الساخنة.jpg",
+    "bytes": 88905,
+    "sha256": "2e50ea4d3fb655850268811b1e41f9932b1a5bb8a533d036f995a4e98c759bdd"
+  },
+  {
+    "path": "sources/menu/hot-drinks/أمريكانو.jpg",
+    "bytes": 84867,
+    "sha256": "0d1a30e8285afccda01e0462ac53f3a6d394bcd3898028e8be53489ac55ee59b"
+  },
+  {
+    "path": "sources/menu/hot-drinks/دلة القهوة العربية.jpg",
+    "bytes": 33475,
+    "sha256": "334a68925c28b680971a4b479ade222c70239704cc913191594c7821fa7042a4"
+  },
+  {
+    "path": "sources/menu/hot-drinks/شوكولاتة موكا.jpg",
+    "bytes": 88791,
+    "sha256": "56b6ecce6d8f3b0490dc4fd39a89ab29bb91bf7e37849cfa5af3689b5e9ac3e9"
+  },
+  {
+    "path": "sources/menu/hot-drinks/قهوة تركية.jpg",
+    "bytes": 81185,
+    "sha256": "46221d27795e2bf901dce011d11d126df9077d51e105f0cb686662905d8375f1"
+  },
+  {
+    "path": "sources/menu/hot-drinks/قهوة فرنسيه.jpg",
+    "bytes": 82737,
+    "sha256": "d10755408faf3603891d5d309fdddf90e5015a6dd244acf4f8fe965dca3ec531"
+  },
+  {
+    "path": "sources/menu/hot-drinks/كابتشينو.jpg",
+    "bytes": 89672,
+    "sha256": "24bd5a250c5d38458fdb5c9d4318dade55c00d409df25a5e1045bc5b1ce15c03"
+  },
+  {
+    "path": "sources/menu/hot-drinks/لاتيه.jpg",
+    "bytes": 85895,
+    "sha256": "823e1182923c5926d1f35e74472a1f31d14e9809a44973c85a4100346582b825"
+  }
+]
